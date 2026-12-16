@@ -84,6 +84,31 @@
 
   </div>
 
+<div id="basketBar">
+  <button type="button" class="frutiger-btn" onclick="openCheckout()">
+    View Basket (<span id="basketCount">0</span>) - £<span id="basketTotal">0.00</span>
+  </button>
+</div>
+
+<div id="checkoutModal">
+  <div class="glossy-panel modal-box">
+    <h3>Your Basket</h3>
+    <div id="basketList"></div>
+    <p><strong>Total: £<span id="modalTotal">0.00</span></strong></p>
+    <hr>
+    <form id="checkoutForm" onsubmit="submitOrder(event)">
+      <input type="text" id="custName" placeholder="Full Name" required>
+      <input type="email" id="custEmail" placeholder="Email Address" required>
+      <input type="text" id="custPostcode" placeholder="UK Postcode (e.g. M14 5TP)" required>
+      <div class="modal-actions">
+        <button type="submit" class="frutiger-btn">Complete Order</button>
+        <button type="button" class="frutiger-btn close-btn" onclick="closeCheckout()">Close</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  
 </body>
 
 <script>
