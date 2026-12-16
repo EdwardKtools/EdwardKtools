@@ -70,3 +70,20 @@ body.theme-rosa .frutiger-btn {
   border: 1px solid rgba(20, 15, 20, 0.4);
   color: #000000;
 }
+body.theme-dorfic .price {
+  color: #cc5200 !important;
+}
+
+body.theme-dorfic header,
+body.theme-dorfic footer,
+body.theme-dorfic header *,
+body.theme-dorfic footer * {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+body.theme-dorfic header,
+body.theme-dorfic footer {
+  background: linear-gradient(180deg, rgba(255, 195, 130, 0.95) 0%, rgba(230, 115, 20, 0.95) 100%) !important;
+  border-color: rgba(255, 160, 75, 0.75) !important;
+}
