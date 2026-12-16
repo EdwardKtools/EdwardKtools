@@ -1,0 +1,72 @@
+/* === FRUTIGER DORFIC (Our Tools - Orange) === */
+body.theme-dorfic {
+  background: linear-gradient(135deg, #fff5eb 0%, #ffd8b1 50%, #ff9e44 100%);
+}
+body.theme-dorfic header, body.theme-dorfic footer,
+body.theme-dorfic .top-bar, body.theme-dorfic .bottom-bar {
+  background: linear-gradient(180deg, rgba(255,195,130,0.92), rgba(230,115,20,0.92));
+  border-color: rgba(255, 160, 75, 0.7);
+}
+body.theme-dorfic .glassy-panel, body.theme-dorfic .glossy-card {
+  background: rgba(255, 250, 244, 0.74);
+  border-color: rgba(255, 160, 75, 0.65);
+}
+body.theme-dorfic .frutiger-btn {
+  background: linear-gradient(180deg, #ffcf96 0%, #ff8c24 50%, #d95d00 100%);
+  color: #ffffff;
+}
+
+/* === FRUTIGER ECO (Your Basket - Light/Dark Green & White) === */
+body.theme-eco {
+  background: linear-gradient(135deg, #f2fff4 0%, #c4f2cb 50%, #68c97a 100%);
+}
+body.theme-eco header, body.theme-eco footer,
+body.theme-eco .top-bar, body.theme-eco .bottom-bar {
+  background: linear-gradient(180deg, rgba(165,235,175,0.92), rgba(34,115,52,0.92));
+  border-color: rgba(45, 135, 65, 0.6);
+}
+body.theme-eco .glassy-panel, body.theme-eco .glossy-card {
+  background: rgba(255, 255, 255, 0.76);
+  border-color: rgba(45, 135, 65, 0.55);
+}
+body.theme-eco .frutiger-btn {
+  background: linear-gradient(180deg, #b8f5c2 0%, #38a852 50%, #1b662d 100%);
+  color: #ffffff;
+}
+
+/* === CLEAN GLASS AERO (Information - Grey, Light Blue, White) === */
+body.theme-info {
+  background: linear-gradient(135deg, #f4f7fa 0%, #dce8f2 50%, #b8cde0 100%);
+}
+body.theme-info header, body.theme-info footer,
+body.theme-info .top-bar, body.theme-info .bottom-bar {
+  background: linear-gradient(180deg, rgba(235,243,250,0.92), rgba(135,160,185,0.92));
+  border-color: rgba(160, 185, 210, 0.75);
+}
+body.theme-info .glassy-panel, body.theme-info .glossy-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(160, 185, 210, 0.7);
+}
+body.theme-info .frutiger-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #c8d9e8 50%, #8fa8bf 100%);
+  color: #102030;
+}
+
+/* === ROSA AERO (Contact Us - Pink, White Edges, Black Text/Hints) === */
+body.theme-rosa {
+  background: linear-gradient(135deg, #fff5f9 0%, #ffd4e7 50%, #ff9ec7 100%);
+}
+body.theme-rosa header, body.theme-rosa footer,
+body.theme-rosa .top-bar, body.theme-rosa .bottom-bar {
+  background: linear-gradient(180deg, rgba(255,215,234,0.92), rgba(220,120,165,0.92));
+  border-color: rgba(20, 15, 20, 0.35);
+}
+body.theme-rosa .glassy-panel, body.theme-rosa .glossy-card {
+  background: rgba(255, 252, 254, 0.78);
+  border-color: rgba(20, 15, 20, 0.35);
+}
+body.theme-rosa .frutiger-btn {
+  background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%);
+  border: 1px solid rgba(20, 15, 20, 0.4);
+  color: #000000;
+}
