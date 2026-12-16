@@ -1,0 +1,170 @@
+[
+  {
+    "name": "16 Oz claw hammer",
+    "maker": "Dewalt",
+    "cost": 31.99,
+    "group": "Tools",
+    "img": "rollo.jpeg"
+  },
+  {
+    "name": "22 Oz claw hammer",
+    "maker": "Spec Ops",
+    "cost": 34.22,
+    "group": "Tools",
+    "img": "shopping.jpg"
+  },
+  {
+    "name": "16 oz ball peen hammer",
+    "maker": "Estwing",
+    "cost": 44.1,
+    "group": "Tools",
+    "img": "pham.jpeg"
+  },
+  {
+    "name": "22 Oz ball peen hammer",
+    "maker": "GEARWRENCH",
+    "cost": 83.3,
+    "group": "Tools",
+    "img": "phamdue.jpeg"
+  },
+  {
+    "name": "16 oz rubber mallet",
+    "maker": "Outwell Outdoor",
+    "cost": 6.99,
+    "group": "Tools",
+    "img": "rubmall.jpeg"
+  },
+  {
+    "name": "22 oz rubber mallet",
+    "maker": "Outwell Outdoor",
+    "cost": 6.99,
+    "group": "Tools",
+    "img": "rubmalldue.jpeg"
+  },
+  {
+    "name": "Benchtop manual lathe",
+    "maker": "Eastwood",
+    "cost": 999,
+    "group": "Machines",
+    "img": "bnctlathe.jpeg"
+  },
+  {
+    "name": "Benchtop CNC lathe",
+    "maker": "Outwell Outdoor",
+    "cost": 4550,
+    "group": "Machines",
+    "img": "cnclathe.jpeg"
+  },
+  {
+    "name": "Free standing manual lathe/h4> From Machine Mart\n\n£466.80\n\nBasket This",
+    "maker": "",
+    "cost": 466.8,
+    "group": "Machines",
+    "img": "fsmlathe.jpeg"
+  },
+  {
+    "name": "Free standing CNC lathe",
+    "maker": "AliBab",
+    "cost": 6000.01,
+    "group": "Machines",
+    "img": "cnclathedue.jpeg"
+  },
+  {
+    "name": "Mini pillar drill",
+    "maker": "Warco",
+    "cost": 192.5,
+    "group": "Machines",
+    "img": "pdril.jpeg"
+  },
+  {
+    "name": "Benchtop pillar drill",
+    "maker": "Scheppach",
+    "cost": 179,
+    "group": "Machines",
+    "img": "btpdril.jpeg"
+  },
+  {
+    "name": "High grit sandpaper",
+    "maker": "Builder Depot",
+    "cost": 9.98,
+    "group": "Consumables",
+    "img": "hgsp.jpeg"
+  },
+  {
+    "name": "Low grit sandpaper",
+    "maker": "TOOL STATION",
+    "cost": 4.99,
+    "group": "Consumables",
+    "img": "lgsp.jpeg"
+  },
+  {
+    "name": "Standard metric alan keys (10)",
+    "maker": "Netceed",
+    "cost": 1.97,
+    "group": "Tools",
+    "img": "a.jpeg"
+  },
+  {
+    "name": "Standard imperial alan keys (10)",
+    "maker": "Sealants and tools direct",
+    "cost": 4.69,
+    "group": "Tools",
+    "img": "adue.jpeg"
+  },
+  {
+    "name": "Pack of 10 carpentry bits, 1-10 mm",
+    "maker": "RENNIE tool company",
+    "cost": 2.39,
+    "group": "Tools",
+    "img": "dbits.jpeg"
+  },
+  {
+    "name": "Pack of 10 carbide bits, 1-10 mm",
+    "maker": "RENNIE tool company",
+    "cost": 10.07,
+    "group": "Tools",
+    "img": "cbits.jpeg"
+  },
+  {
+    "name": "Flat nose pliers",
+    "maker": "DigiKey",
+    "cost": 16.84,
+    "group": "Tools",
+    "img": "pl.jpeg"
+  },
+  {
+    "name": "Wire strippers",
+    "maker": "12 Volt Planet",
+    "cost": 19.88,
+    "group": "Tools",
+    "img": "stripp.jpeg"
+  },
+  {
+    "name": "Coping saw",
+    "maker": "BAHCO",
+    "cost": 19.98,
+    "group": "Machines",
+    "img": "cpsaw.jpeg"
+  },
+  {
+    "name": "Hacksaw",
+    "maker": "WinStanleys Bikes",
+    "cost": 24.99,
+    "group": "Machines",
+    "img": "HSAW.jpeg"
+  },
+  {
+    "name": "Prusa MK4",
+    "maker": "Amazon",
+    "cost": 999,
+    "group": "Machines",
+    "img": "pmk.jpeg"
+  },
+  {
+    "name": "Prusa XL",
+    "maker": "PRUSA RESEARCH",
+    "cost": 2099,
+    "group": "Machines",
+    "img": "pxl.jpeg"
+  }
+]
