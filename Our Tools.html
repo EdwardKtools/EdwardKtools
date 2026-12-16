@@ -109,7 +109,7 @@ function draw() {
 
 cat.onchange = draw;
 sort.onchange = draw;
-fetch('products.json').then(r => r.json()).then(d => { items = d; draw(); });
+fetch('OurProducts.json').then(r => r.json()).then(d => { items = d; draw(); });
 </script>
 
 </html>
