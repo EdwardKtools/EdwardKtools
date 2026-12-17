@@ -358,6 +358,10 @@ body.theme-eco .main-content h2, body.theme-eco .filter-sidebar h3 { color: #1b6
 body.theme-eco .frutiger-btn { background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%); border-color: #155724; color: #ffffff; }
 
 /* glass information */
+body.theme-info {
+  background-image: none !important;
+  background-color: #000000 !important;
+}
 #bg-video {
   position: fixed;
   top: 0;
