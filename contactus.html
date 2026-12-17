@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - Edwards Ktools</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="theme-rosa">
+  <header class="top-bar">
+    <div class="logo-wrap"><img src="EdwardsKtoolslogo.jpeg" alt="Logo"><span>Edwards Ktools</span></div>
+    <nav class="nav-links">
+      <a href="index.html" class="frutiger-btn">Home</a>
+      <a href="Our Tools.html" class="frutiger-btn">Our Tools</a>
+      <a href="basket.html" class="frutiger-btn">Your Basket</a>
+      <a href="information.html" class="frutiger-btn">Information</a>
+      <a href="contactus.html" class="frutiger-btn">Contact Us</a>
+      <a href="aboutus.html" class="frutiger-btn">About Us</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap" style="max-width:650px;">
+    <section class="glassy-panel">
+      <h2>Contact Edwards Ktools Support</h2>
+      <p style="margin:8px 0 16px;">Have a question about lathe specifications, bulk school orders, or delivery times? Send our team a message below.</p>
+      <form onsubmit="event.preventDefault();alert('Message sent to Edwards Ktools Support!');this.reset();" style="display:flex;flex-direction:column;gap:12px;">
+        <input type="text" placeholder="Your Name" required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.35);">
+        <input type="email" placeholder="Your Email Address" required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.35);">
+        <select style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.35);">
+          <option>Product &amp; Machine Enquiry</option>
+          <option>Order &amp; Delivery Support</option>
+          <option>Manufacturer Partnership</option>
+        </select>
+        <textarea rows="4" placeholder="Write your message here..." required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.35);"></textarea>
+        <button type="submit" class="frutiger-btn" style="align-self:flex-start;">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bottom-bar">
+    <div class="logo-wrap"><img src="EdwardsKtoolslogo.jpeg" alt="Logo"><span>Edwards Ktools &copy; 2026</span></div>
+    <div class="nav-links"><a href="information.html" class="frutiger-btn">Terms &amp; Info</a><a href="contactus.html" class="frutiger-btn">Contact</a></div>
+  </footer>
+</body>
+</html>
