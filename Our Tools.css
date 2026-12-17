@@ -1,4 +1,4 @@
-/*NORMAL LAYOUT*/
+/* normal theme */
 body {
   background-image: url("asadal_stock_69.jpeg");
   background-size: cover;
@@ -301,7 +301,7 @@ body {
   }
 }
 
-/* CHECKOUT FLOATING BASKET BAR */
+/* basket popup */
 #basketBar { position: fixed; bottom: 20px; right: 20px; z-index: 999; }
 #checkoutModal { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); z-index: 1000; align-items: center; justify-content: center; }
 .modal-box { background: #e8f6ff; padding: 24px; border-radius: 16px; max-width: 460px; width: 90%; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); }
@@ -312,73 +312,37 @@ body {
 .modal-actions .frutiger-btn { flex: 1; }
 .close-btn { background: #ccc; color: #222; }
 
-/*    FRUTIGER DORFIC (Our Tools - Vintage & Clear Orange) */
-body.theme-dorfic {
-  background: linear-gradient(135deg, #fff5eb 0%, #ffd8b1 50%, #ff9e44 100%) !important;
-}
-body.theme-dorfic .h1 {
-  color: #5e2400 !important;
-  border-bottom: 2px solid #ff9636 !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 45%, #ff8c24 50%, #d95d00 100%) !important;
-}
-body.theme-dorfic .title h1 { color: #5e2400 !important; }
-body.theme-dorfic .links a {
-  text-shadow: 1px 1px 3px rgba(140, 45, 0, 0.75) !important;
-  background: rgba(255, 255, 255, 0.22) !important;
-  border-color: rgba(255, 255, 255, 0.45) !important;
-}
-body.theme-dorfic .links a:hover {
-  background: rgba(255, 255, 255, 0.5) !important;
-  color: #7a3000 !important;
-}
-body.theme-dorfic .footer-bar {
-  border-top: 2px solid #ff9636 !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 20%, #e66b00 70%, #8f3d00 100%) !important;
-}
-body.theme-dorfic .footer-mid p { color: #ffe8d1 !important; }
-body.theme-dorfic .glassy-panel,
-body.theme-dorfic .glossy-card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(255,238,220,0.8) 100%) !important;
-  border-color: #ffffff !important;
-}
-body.theme-dorfic .filter-sidebar h3,
-body.theme-dorfic .main-content h2,
-body.theme-dorfic .main-content h3 { color: #ff6a00 !important; }
-body.theme-dorfic .filter-sidebar label { color: #e65c00 !important; }
-body.theme-dorfic .filter-sidebar select {
-  border: 2px solid #ff8c24 !important;
-  color: #cc4e00 !important;
-  background: #fffaf5 !important;
-}
-body.theme-dorfic .product-img {
-  background: linear-gradient(to bottom, #fff3e6, #ffd4a8) !important;
-  border-color: #ff9e44 !important;
-}
-body.theme-dorfic .price { color: #e65c00 !important; }
-body.theme-dorfic .frutiger-btn {
-  background: linear-gradient(to bottom, #ffbe7d 0%, #ff8c24 48%, #e66b00 52%, #b84d00 100%) !important;
-  border-color: #b84d00 !important;
-  color: #ffffff !important;
-}
+/* frutiger dorfic our tools */
+body.theme-dorfic { background: linear-gradient(135deg, #fff5eb 0%, #ffd8b1 50%, #ff9e44 100%); }
+body.theme-dorfic .h1 { color: #5e2400; border-bottom-color: #ff9636; background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 45%, #ff8c24 50%, #d95d00 100%); }
+body.theme-dorfic .title h1 { color: #5e2400; }
+body.theme-dorfic .links a { text-shadow: 1px 1px 3px rgba(140, 45, 0, 0.75); background: rgba(255, 255, 255, 0.22); border-color: rgba(255, 255, 255, 0.45); }
+body.theme-dorfic .links a:hover { background: rgba(255, 255, 255, 0.5); color: #7a3000; }
+body.theme-dorfic .footer-bar { border-top-color: #ff9636; background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 20%, #e66b00 70%, #8f3d00 100%); }
+body.theme-dorfic .footer-mid p { color: #ffe8d1; }
+body.theme-dorfic .glassy-panel, body.theme-dorfic .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(255,238,220,0.8) 100%); }
+body.theme-dorfic .filter-sidebar h3, body.theme-dorfic .main-content h2, body.theme-dorfic .main-content h3 { color: #ff6a00; }
+body.theme-dorfic .filter-sidebar label { color: #e65c00; }
+body.theme-dorfic .filter-sidebar select { border: 2px solid #ff8c24; color: #cc4e00; background: #fffaf5; }
+body.theme-dorfic .product-img { background: linear-gradient(to bottom, #fff3e6, #ffd4a8); border-color: #ff9e44; }
+body.theme-dorfic .price { color: #e65c00; }
+body.theme-dorfic .frutiger-btn { background: linear-gradient(to bottom, #ffbe7d 0%, #ff8c24 48%, #e66b00 52%, #b84d00 100%); border-color: #b84d00; color: #ffffff; }
 
-/* FRUTIGER eco*/
-body.theme-eco {
-  background: linear-gradient(135deg, #f2fff4 0%, #c4f2cb 50%, #68c97a 100%) !important;
-}
-body.theme-eco .h1 {
-  color: #0b4219 !important;
-  border-bottom: 2px solid #48b861 !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 45%, #48b861 50%, #1d7a34 100%) !important;
-}
-body.theme-eco .title h1 { color: #0b4219 !important; }
-body.theme-eco .footer-bar {
-  border-top: 2px solid #48b861 !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 20%, #1d7a34 70%, #0b4219 100%) !important;
-}
-body.theme-eco .glassy-panel,
-body.theme-eco .glossy-card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(226,252,231,0.8) 100%) !important;
-}
-body.theme-eco .frutiger-btn {
-  background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%) !important;
-  border-color: #155724 !important;
+/* frutiger eco basket */
+body.theme-eco { background: linear-gradient(135deg, #f2fff4 0%, #c4f2cb 50%, #68c97a 100%); }
+body.theme-eco .h1 { color: #0b4219; border-bottom-color: #48b861; background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 45%, #48b861 50%, #1d7a34 100%); }
+body.theme-eco .title h1 { color: #0b4219; }
+body.theme-eco .footer-bar { border-top-color: #48b861; background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 20%, #1d7a34 70%, #0b4219 100%); }
+body.theme-eco .glassy-panel, body.theme-eco .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(226,252,231,0.8) 100%); }
+body.theme-eco .frutiger-btn { background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%); border-color: #155724; color: #ffffff; }
+
+/* glass information */
+body.theme-info { background: linear-gradient(135deg, #f4f7fa 0%, #dce8f2 50%, #b8cde0 100%); }
+body.theme-info .h1 { color: #1e2d3d; border-bottom-color: #9cb5cc; background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 45%, #9cb5cc 50%, #68829c 100%); }
+body.theme-info .title h1 { color: #1e2d3d; }
+body.theme-info .footer-bar { border-top-color: #9cb5cc; background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 20%, #68829c 70%, #3b4e61 100%); }
+body.theme-info .glassy-panel, body.theme-info .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(235,242,248,0.8) 100%); }
+body.theme-info .frutiger-btn { background: linear-gradient(to bottom, #ffffff 0%, #d4e2ee 48%, #a6bed4 52%, #7893ad 100%); border-color: #7893ad; color: #102030; text-shadow: none; }
+
+/* rosa aero contact */
+body.theme-rosa { background: linear-gradient(135deg, #fff5f9 0%, #ffd4e7 50%, #ff9ec7 100%); }
