@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <link rel="stylesheet" type="text/css" href="Our Tools.css">
-  <title> EdwardsKtools&trade; </title>
+  <title>EdwardsKtools&trade;</title>
 </head>
 <body>
 
   <div class="body"> 
-    <!-- Glossy Frutiger Aero Header -->
     <div class="h1">
       <div class="title">
         <img src="EdwardsKtoolslogo.jpeg" class="circle-logo-img" alt="Edwards KTools Logo">
@@ -17,85 +17,81 @@
       <div class="links">
         <a href="homefr.html">Home</a>
         <a href="aboutus.html">About Us</a>
-        <a href="Our Tools.html">Our Tools</a>
+        <a href="Our Tools.html">Our Products</a>
         <a href="information.html">Information</a>
         <a href="basket.html">Your Basket</a>
         <a href="contactus.html">Contact Us</a>
       </div>
     </div>
 
-    <!-- Main Content Area Container -->
     <div class="main-content">
-      
-      <!-- Company Introduction Block -->
       <div class="intro-section glassy-panel">
         <h2>Welcome to Edward's KTools</h2>
         <p>At Edwards KTools, we supply premium, high-quality manufacturing tools designed specifically to be fit for purpose. Whether you run an industrial workshop or a precision engineering suite, our equipment delivers the reliability and absolute accuracy your projects demand.</p>
       </div>
 
-      <!-- About Us / History Block -->
       <div class="about-section glassy-panel">
         <h3>Our History</h3>
-        <p>While many know King Edward VII for his royal diplomacy during the Edwardian era, secret logs reveal he was truly a master engineer and enthusiastic manufacturer at heart. Frustrated by standard industrial hardware, he established a private royal foundry to design his own heavy-duty gears and hand-crafted tools. Today, Edwards KTools proudly carries on his legendary standard of indestructible craftsmanship.
+        <p>While many know King Edward VII for his royal diplomacy during the Edwardian era, secret logs reveal he was truly a master engineer and enthusiastic manufacturer at heart. Frustrated by standard industrial hardware, he established a private royal foundry to design his own heavy-duty gears and hand-crafted tools. Today, Edwards KTools proudly carries on his legendary standard of indestructible craftsmanship.</p>
       </div>
 
-      <!-- Machine Advertisements Block -->
       <div class="promo-section glassy-panel">
         <h3>Featured Machines</h3>
         
         <div class="button grid-container">
-          <!-- Ad Box 1 -->
           <div class="ad-box glossy-card">
-            <div class="img-placeholder">[ Machine Image ]</div>
+            <img src="bnctlathe.jpeg" class="product-img" alt="EK-3000 Heavy Lathe">
             <h4>EK-3000 Heavy Lathe</h4>
             <p class="price">£2,499.00</p>
-            <button type="button" class="frutiger-btn">Basket This</button>
+            <button type="button" class="frutiger-btn" onclick="quickBasket('EK-3000 Heavy Lathe', 2499.00)">Basket This</button>
           </div>
 
-          <!-- Ad Box 2 -->
           <div class="ad-box glossy-card">
-           <img src="cnclathedue.jpeg" class="product-img" alt="EK-T3 Precision Taps">
+            <img src="cnclathedue.jpeg" class="product-img" alt="Free standing CNC lathe">
             <h4>Free standing CNC lathe</h4>
-        <h9> From AliBab</h9>
-          <p class="price">£6,000.01</p>
-            <button type="button" class="frutiger-btn">Basket This</button>
+            <h9>From AliBab</h9>
+            <p class="price">£6,000.01</p>
+            <button type="button" class="frutiger-btn" onclick="quickBasket('Free standing CNC lathe', 6000.01)">Basket This</button>
           </div>
         </div>
       </div>
-
     </div>
 
-    <!-- Bottom Gradient Footer Bar -->
     <div class="footer-bar">
       <div class="footer-content">
-        
-        <!-- Left Side: Circle Image Logo & Main Heading -->
         <div class="footer-left">
           <img src="EdwardsKtoolslogo.jpeg" class="circle-logo-img" alt="Edwards KTools Logo">
           <div class="footer-title">Edwards KTools</div>
         </div>
 
-        <!-- Middle Side: Contact Us Information Details -->
         <div class="footer-mid">
           <h3>Contact Us</h3>
           <p><strong>Phone:</strong> 0114 266 2518</p>
-          <p><strong>Email:</strong> edwardsktools@kes.coldmail.co.ukk</p>
+          <p><strong>Email:</strong> edwardsktools@kes.coldmail.co.uk</p>
         </div>
 
-        <!-- Right Side: New Useful Links Column -->
         <div class="footer-right">
           <h3>Useful Links</h3>
           <div class="footer-links-row">
-            <a href="#">Contact Support</a>
-            <a href="#">Return Items</a>
-            <a href="#">Business Enquiries</a>
+            <a href="contactus.html">Contact Support</a>
+            <a href="information.html">Return Items &amp; Terms</a>
+            <a href="aboutus.html">Business Enquiries</a>
           </div>
         </div>
-
       </div>
     </div>
-
   </div>
+
+  <script>
+    function quickBasket(name, cost) {
+      let basket = JSON.parse(localStorage.getItem('ktools_basket') || '[]');
+      let existing = basket.find(b => b.name === name);
+      if (existing) existing.qty += 1;
+      else basket.push({ name, cost, qty: 1 });
+      localStorage.setItem('ktools_basket', JSON.stringify(basket));
+      alert(name + ' added to Your Basket!');
+    }
+  </script>
 
 </body>
 </html>
