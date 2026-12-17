@@ -443,3 +443,8 @@ body.theme-aboutus .glassy-panel, body.theme-aboutus .glossy-card { background: 
 body.theme-rosa .main-content h2, body.theme-aboutus .main-content h2, body.theme-aboutus .main-content h3 { color: #1a0d13; }
 body.theme-rosa .frutiger-btn, body.theme-aboutus .frutiger-btn { background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%); border: 1px solid rgba(0, 0, 0, 0.45); color: #000000; text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8); }
 
+body.theme-dorfic .footer-links-row a:hover { color: #ffe8d1; }
+body.theme-eco .footer-links-row a:hover { color: #d4fce0; }
+body.theme-info .footer-links-row a:hover { color: #dce8f2; }
+body.theme-rosa .footer-links-row a:hover,
+body.theme-aboutus .footer-links-row a:hover { color: #333333; }
