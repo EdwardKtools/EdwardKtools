@@ -335,20 +335,58 @@ body.theme-dorfic .price { color: #e65c00; }
 body.theme-dorfic .frutiger-btn { background: linear-gradient(to bottom, #ffbe7d 0%, #ff8c24 48%, #e66b00 52%, #b84d00 100%); border-color: #b84d00; color: #ffffff; }
 
 /* frutiger eco basket */
-body.theme-eco { background: linear-gradient(135deg, #f2fff4 0%, #c4f2cb 50%, #68c97a 100%); }
+body.theme-eco {
+  background-image: url("frutigereco.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
 body.theme-eco .h1 { color: #0b4219; border-bottom-color: #48b861; background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 45%, #48b861 50%, #1d7a34 100%); }
 body.theme-eco .title h1 { color: #0b4219; }
 body.theme-eco .footer-bar { border-top-color: #48b861; background-image: linear-gradient(to bottom, #ffffff 0%, #a5ebb2 20%, #1d7a34 70%, #0b4219 100%); }
-body.theme-eco .glassy-panel, body.theme-eco .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(226,252,231,0.8) 100%); }
+body.theme-eco .glassy-panel, body.theme-eco .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(226,252,231,0.84) 100%); }
+body.theme-eco .main-content h2, body.theme-eco .filter-sidebar h3 { color: #1b662d; }
 body.theme-eco .frutiger-btn { background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%); border-color: #155724; color: #ffffff; }
 
 /* glass information */
-body.theme-info { background: linear-gradient(135deg, #f4f7fa 0%, #dce8f2 50%, #b8cde0 100%); }
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+  pointer-events: none;
+}
+
 body.theme-info .h1 { color: #1e2d3d; border-bottom-color: #9cb5cc; background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 45%, #9cb5cc 50%, #68829c 100%); }
 body.theme-info .title h1 { color: #1e2d3d; }
 body.theme-info .footer-bar { border-top-color: #9cb5cc; background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 20%, #68829c 70%, #3b4e61 100%); }
-body.theme-info .glassy-panel, body.theme-info .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(235,242,248,0.8) 100%); }
+body.theme-info .glassy-panel, body.theme-info .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.92) 0%, rgba(235,242,248,0.86) 100%); }
+body.theme-info .main-content h2, body.theme-info .main-content h3 { color: #1e2d3d; }
 body.theme-info .frutiger-btn { background: linear-gradient(to bottom, #ffffff 0%, #d4e2ee 48%, #a6bed4 52%, #7893ad 100%); border-color: #7893ad; color: #102030; text-shadow: none; }
 
-/* rosa aero contact */
-body.theme-rosa { background: linear-gradient(135deg, #fff5f9 0%, #ffd4e7 50%, #ff9ec7 100%); }
+/* rosa aero contact & about us */
+body.theme-rosa, body.theme-aboutus {
+  background-image: url("rosaaero.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+body.theme-aboutus {
+  background-image: url("rosaaeroplanet.jpeg");
+  background-color: #ffd4e7;
+}
+body.theme-rosa .h1, body.theme-aboutus .h1 { color: #1a0d13; border-bottom-color: rgba(0, 0, 0, 0.35); background-image: linear-gradient(to bottom, #ffffff 0%, #ffc2dd 45%, #ff85b8 50%, #e0528d 100%); }
+body.theme-rosa .title h1, body.theme-aboutus .title h1 { color: #1a0d13; }
+body.theme-rosa .links a, body.theme-aboutus .links a { color: #000000; text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8); border-color: rgba(0, 0, 0, 0.35); background: radial-gradient(circle at 50% 50%, rgba(255,145,195,0.75) 45%, rgba(255,255,255,0.95) 100%); }
+body.theme-rosa .footer-bar, body.theme-aboutus .footer-bar { color: #000000; border-top-color: rgba(0, 0, 0, 0.35); background-image: linear-gradient(to bottom, #ffffff 0%, #ffc2dd 20%, #ff85b8 70%, #d94a86 100%); }
+body.theme-rosa .footer-mid h3, body.theme-rosa .footer-right h3, body.theme-rosa .footer-mid p, body.theme-rosa .footer-links-row a,
+body.theme-aboutus .footer-mid h3, body.theme-aboutus .footer-right h3, body.theme-aboutus .footer-mid p, body.theme-aboutus .footer-links-row a { color: #000000; text-shadow: 0 1px 1px rgba(255, 255, 255, 0.7); }
+body.theme-rosa .glassy-panel, body.theme-rosa .glossy-card,
+body.theme-aboutus .glassy-panel, body.theme-aboutus .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(255,230,242,0.84) 100%); border-color: rgba(0, 0, 0, 0.3); }
+body.theme-rosa .main-content h2, body.theme-aboutus .main-content h2, body.theme-aboutus .main-content h3 { color: #1a0d13; }
+body.theme-rosa .frutiger-btn, body.theme-aboutus .frutiger-btn { background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%); border: 1px solid rgba(0, 0, 0, 0.45); color: #000000; text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8); }
