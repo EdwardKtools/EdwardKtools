@@ -1,6 +1,318 @@
-/* =========================================================
-   1. FRUTIGER DORFIC (Our Tools - Vintage & Clear Orange)
-   ========================================================= */
+/*NORMAL LAYOUT*/
+body {
+  background-image: url("asadal_stock_69.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.h1 {
+  font-family: 'Segoe UI', Verdana, sans-serif;
+  font-size: medium;
+  color: #013b75;
+  border-bottom: 2px solid #5da7e5;
+  min-height: 65px;
+  padding: 10px 0;
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background-image: linear-gradient(to bottom, #ffffff 0%, #89c4f4 45%, #4fa3e3 50%, #1d7ecb 100%);
+  align-items: center;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.7);
+}
+
+.logoh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 15px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding-left: 20px;
+}
+
+.title h1 {
+  font-size: 22px;
+  margin: 0;
+  color: #013468;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.links {
+  padding-right: 20px;
+}
+
+.links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 15px;
+  font-size: 14px;
+  -webkit-text-stroke: 0px;
+  text-shadow: 1px 1px 3px rgba(0, 57, 153, 0.7);
+  padding: 5px 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+}
+
+.links a:hover {
+  background: rgba(255, 255, 255, 0.4);
+  color: #013b75;
+  text-shadow: none;
+}
+
+.glassy-panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(240,248,255,0.75) 100%);
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 2px solid #ffffff;
+  border-radius: 16px;
+}
+
+.main-content {
+  max-width: 950px;
+  margin: 40px auto;
+  text-align: left;
+}
+
+.main-content h2, .main-content h3 {
+  color: #01468d;
+  margin-top: 0;
+}
+
+.grid-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: transparent;
+  border: none;
+  padding: 10px 0;
+}
+
+.glossy-card {
+  border: 2px solid #ffffff;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(226,242,255,0.8) 100%);
+  width: 220px;
+  text-align: center;
+  border-radius: 14px;
+}
+
+.img-placeholder {
+  background: linear-gradient(to bottom, #e4efff, #b9d7ff);
+  border: 1px solid #99c2f6;
+  height: 120px;
+  line-height: 120px;
+  margin-bottom: 12px;
+  color: #386fa4;
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0060c0;
+}
+
+.frutiger-btn {
+  background: linear-gradient(to bottom, #72cb23 0%, #52b100 48%, #419300 52%, #2d6b00 100%);
+  color: white;
+  border: 1px solid #418203;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  width: 100%;
+}
+
+.frutiger-btn:hover {
+  background: linear-gradient(to bottom, #8ae03c 0%, #63cc00 48%, #51b300 52%, #3a8700 100%);
+}
+
+.footer-bar {
+  font-family: 'Segoe UI', Verdana, sans-serif;
+  color: #ffffff;
+  border-top: 2px solid #5da7e5;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: 50px;
+  background-image: linear-gradient(to bottom, #ffffff 0%, #89c4f4 20%, #1d7ecb 70%, #014184 100%);
+  padding: 35px 0;
+  -webkit-text-stroke: 0px;
+}
+
+.footer-content {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.circle-logo-img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  filter: drop-shadow(0px 0px 8px rgba(255,255,255,0.6));
+}
+
+.footer-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+.footer-mid h3, .footer-right h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #ffffff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+}
+
+.footer-mid p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: #e2f1ff;
+}
+
+.footer-links-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-links-row a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.footer-links-row a:hover {
+  text-decoration: underline;
+  color: #cbe5ff;
+}
+
+.tools-layout-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.filter-sidebar {
+  width: 220px;
+  text-align: left;
+  height: fit-content;
+}
+
+.filter-sidebar label {
+  display: block;
+  font-weight: bold;
+  color: #01468d;
+  font-size: 13px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.product-img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  background: linear-gradient(to bottom, #e4efff, #b9d7ff);
+  border: 1px solid #99c2f6;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.filter-sidebar select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #99c2f6;
+  background: #ffffff;
+  border-radius: 6px;
+  color: #013b75;
+  font-family: inherit;
+}
+
+.products-grid-section {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 25px;
+}
+
+.products-grid-section .ad-box {
+  margin: 0;
+  width: calc(33.333% - 17px);
+  min-width: 200px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .products-grid-section .ad-box {
+    width: calc(50% - 13px);
+  }
+}
+
+@media (max-width: 520px) {
+  .tools-layout-container {
+    flex-direction: column;
+  }
+  .products-grid-section .ad-box {
+    width: 100%;
+  }
+}
+
+/* CHECKOUT FLOATING BASKET BAR */
+#basketBar { position: fixed; bottom: 20px; right: 20px; z-index: 999; }
+#checkoutModal { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); z-index: 1000; align-items: center; justify-content: center; }
+.modal-box { background: #e8f6ff; padding: 24px; border-radius: 16px; max-width: 460px; width: 90%; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); }
+#basketList { max-height: 180px; overflow-y: auto; margin: 12px 0; }
+#checkoutForm { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+#checkoutForm input { padding: 8px; border-radius: 6px; border: 1px solid #88c; }
+.modal-actions { display: flex; gap: 10px; margin-top: 8px; }
+.modal-actions .frutiger-btn { flex: 1; }
+.close-btn { background: #ccc; color: #222; }
+
+/*    FRUTIGER DORFIC (Our Tools - Vintage & Clear Orange) */
 body.theme-dorfic {
   background: linear-gradient(135deg, #fff5eb 0%, #ffd8b1 50%, #ff9e44 100%) !important;
 }
@@ -9,9 +321,7 @@ body.theme-dorfic .h1 {
   border-bottom: 2px solid #ff9636 !important;
   background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 45%, #ff8c24 50%, #d95d00 100%) !important;
 }
-body.theme-dorfic .title h1 {
-  color: #5e2400 !important;
-}
+body.theme-dorfic .title h1 { color: #5e2400 !important; }
 body.theme-dorfic .links a {
   text-shadow: 1px 1px 3px rgba(140, 45, 0, 0.75) !important;
   background: rgba(255, 255, 255, 0.22) !important;
@@ -25,9 +335,7 @@ body.theme-dorfic .footer-bar {
   border-top: 2px solid #ff9636 !important;
   background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 20%, #e66b00 70%, #8f3d00 100%) !important;
 }
-body.theme-dorfic .footer-mid p {
-  color: #ffe8d1 !important;
-}
+body.theme-dorfic .footer-mid p { color: #ffe8d1 !important; }
 body.theme-dorfic .glassy-panel,
 body.theme-dorfic .glossy-card {
   background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(255,238,220,0.8) 100%) !important;
@@ -35,12 +343,8 @@ body.theme-dorfic .glossy-card {
 }
 body.theme-dorfic .filter-sidebar h3,
 body.theme-dorfic .main-content h2,
-body.theme-dorfic .main-content h3 {
-  color: #ff6a00 !important;
-}
-body.theme-dorfic .filter-sidebar label {
-  color: #e65c00 !important;
-}
+body.theme-dorfic .main-content h3 { color: #ff6a00 !important; }
+body.theme-dorfic .filter-sidebar label { color: #e65c00 !important; }
 body.theme-dorfic .filter-sidebar select {
   border: 2px solid #ff8c24 !important;
   color: #cc4e00 !important;
@@ -50,18 +354,14 @@ body.theme-dorfic .product-img {
   background: linear-gradient(to bottom, #fff3e6, #ffd4a8) !important;
   border-color: #ff9e44 !important;
 }
-body.theme-dorfic .price {
-  color: #e65c00 !important;
-}
+body.theme-dorfic .price { color: #e65c00 !important; }
 body.theme-dorfic .frutiger-btn {
   background: linear-gradient(to bottom, #ffbe7d 0%, #ff8c24 48%, #e66b00 52%, #b84d00 100%) !important;
   border-color: #b84d00 !important;
   color: #ffffff !important;
 }
 
-/* =========================================================
-   2. FRUTIGER ECO (Your Basket - Light/Dark Green & White)
-   ========================================================= */
+/* FRUTIGER eco*/
 body.theme-eco {
   background: linear-gradient(135deg, #f2fff4 0%, #c4f2cb 50%, #68c97a 100%) !important;
 }
@@ -82,74 +382,3 @@ body.theme-eco .glossy-card {
 body.theme-eco .frutiger-btn {
   background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%) !important;
   border-color: #155724 !important;
-  color: #ffffff !important;
-}
-
-/* =========================================================
-   3. CLEAN GLASS AERO (Information - Grey, Light Blue, White)
-   ========================================================= */
-body.theme-info {
-  background: linear-gradient(135deg, #f4f7fa 0%, #dce8f2 50%, #b8cde0 100%) !important;
-}
-body.theme-info .h1 {
-  color: #1e2d3d !important;
-  border-bottom: 2px solid #9cb5cc !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 45%, #9cb5cc 50%, #68829c 100%) !important;
-}
-body.theme-info .title h1 { color: #1e2d3d !important; }
-body.theme-info .footer-bar {
-  border-top: 2px solid #9cb5cc !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 20%, #68829c 70%, #3b4e61 100%) !important;
-}
-body.theme-info .glassy-panel,
-body.theme-info .glossy-card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(235,242,248,0.8) 100%) !important;
-}
-body.theme-info .frutiger-btn {
-  background: linear-gradient(to bottom, #ffffff 0%, #d4e2ee 48%, #a6bed4 52%, #7893ad 100%) !important;
-  border-color: #7893ad !important;
-  color: #102030 !important;
-  text-shadow: none !important;
-}
-
-/* =========================================================
-   4. ROSA AERO (Contact Us - Pink, White Edges, Black Hints)
-   ========================================================= */
-body.theme-rosa {
-  background: linear-gradient(135deg, #fff5f9 0%, #ffd4e7 50%, #ff9ec7 100%) !important;
-}
-body.theme-rosa .h1 {
-  color: #1a0d13 !important;
-  border-bottom: 2px solid rgba(0, 0, 0, 0.35) !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #ffc2dd 45%, #ff85b8 50%, #e0528d 100%) !important;
-}
-body.theme-rosa .title h1 { color: #1a0d13 !important; }
-body.theme-rosa .links a {
-  color: #000000 !important;
-  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8) !important;
-  border-color: rgba(0, 0, 0, 0.35) !important;
-  background: radial-gradient(circle at 50% 50%, rgba(255,145,195,0.75) 45%, rgba(255,255,255,0.95) 100%) !important;
-}
-body.theme-rosa .footer-bar {
-  color: #000000 !important;
-  border-top: 2px solid rgba(0, 0, 0, 0.35) !important;
-  background-image: linear-gradient(to bottom, #ffffff 0%, #ffc2dd 20%, #ff85b8 70%, #d94a86 100%) !important;
-}
-body.theme-rosa .footer-mid h3,
-body.theme-rosa .footer-right h3,
-body.theme-rosa .footer-mid p,
-body.theme-rosa .footer-links-row a {
-  color: #000000 !important;
-  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.7) !important;
-}
-body.theme-rosa .glassy-panel,
-body.theme-rosa .glossy-card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(255,230,242,0.8) 100%) !important;
-  border-color: rgba(0, 0, 0, 0.3) !important;
-}
-body.theme-rosa .frutiger-btn {
-  background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%) !important;
-  border: 1px solid rgba(0, 0, 0, 0.45) !important;
-  color: #000000 !important;
-  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8) !important;
-}
