@@ -313,7 +313,13 @@ body {
 .close-btn { background: #ccc; color: #222; }
 
 /* frutiger dorfic our tools */
-body.theme-dorfic { background: linear-gradient(135deg, #fff5eb 0%, #ffd8b1 50%, #ff9e44 100%); }
+body.theme-dorfic {
+  background-image: url("dorfi.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
 body.theme-dorfic .h1 { color: #5e2400; border-bottom-color: #ff9636; background-image: linear-gradient(to bottom, #ffffff 0%, #ffbe7d 45%, #ff8c24 50%, #d95d00 100%); }
 body.theme-dorfic .title h1 { color: #5e2400; }
 body.theme-dorfic .links a { text-shadow: 1px 1px 3px rgba(140, 45, 0, 0.75); background: rgba(255, 255, 255, 0.22); border-color: rgba(255, 255, 255, 0.45); }
