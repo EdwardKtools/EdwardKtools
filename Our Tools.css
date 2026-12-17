@@ -44,10 +44,12 @@ body {
   justify-content: center;
 }
 
+/* Title of website */
 .title {
   display: flex;
-  justify-content: center;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
   padding-left: 20px;
 }
 
@@ -59,6 +61,12 @@ body {
 }
 
 .links {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
   padding-right: 20px;
 }
 
@@ -66,15 +74,15 @@ body {
   color: #ffffff;
   text-decoration: none;
   font-weight: bold;
-  margin-left: 15px;
   font-size: 14px;
   -webkit-text-stroke: 0px;
   text-shadow: 1px 1px 3px rgba(0, 57, 153, 0.7);
-  padding: 5px 10px;
+  padding: 6px 14px;
   background: rgba(255, 255, 255, 0.15);
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 15px;
 }
+
 
 .links a:hover {
   background: rgba(255, 255, 255, 0.4);
@@ -368,6 +376,49 @@ body.theme-info .glassy-panel, body.theme-info .glossy-card { background: linear
 body.theme-info .main-content h2, body.theme-info .main-content h3 { color: #1e2d3d; }
 body.theme-info .frutiger-btn { background: linear-gradient(to bottom, #ffffff 0%, #d4e2ee 48%, #a6bed4 52%, #7893ad 100%); border-color: #7893ad; color: #102030; text-shadow: none; }
 
+/* about us timeline */
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.timeline-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.timeline-badge {
+  background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%);
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  color: #000000;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 15px;
+  min-width: 65px;
+  text-align: center;
+}
+
+.timeline-text h4 {
+  margin: 0 0 5px 0;
+  color: #1a0d13;
+  font-size: 16px;
+}
+
+.timeline-text p {
+  margin: 0;
+  font-size: 13px;
+  color: #222;
+}
+
+
 /* rosa aero contact & about us */
 body.theme-rosa, body.theme-aboutus {
   background-image: url("rosaaero.jpeg");
@@ -390,3 +441,46 @@ body.theme-rosa .glassy-panel, body.theme-rosa .glossy-card,
 body.theme-aboutus .glassy-panel, body.theme-aboutus .glossy-card { background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(255,230,242,0.84) 100%); border-color: rgba(0, 0, 0, 0.3); }
 body.theme-rosa .main-content h2, body.theme-aboutus .main-content h2, body.theme-aboutus .main-content h3 { color: #1a0d13; }
 body.theme-rosa .frutiger-btn, body.theme-aboutus .frutiger-btn { background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%); border: 1px solid rgba(0, 0, 0, 0.45); color: #000000; text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8); }
+
+/* about us timeline */
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.timeline-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.timeline-badge {
+  background: radial-gradient(circle at 50% 50%, #ff85b8 45%, #ffffff 100%);
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  color: #000000;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 15px;
+  min-width: 65px;
+  text-align: center;
+}
+
+.timeline-text h4 {
+  margin: 0 0 5px 0;
+  color: #1a0d13;
+  font-size: 16px;
+}
+
+.timeline-text p {
+  margin: 0;
+  font-size: 13px;
+  color: #222;
+}
+
