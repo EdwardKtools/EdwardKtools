@@ -362,15 +362,12 @@ body.theme-info {
   background-image: none !important;
   background-color: #000000 !important;
 }
-#bg-video {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  object-fit: cover;
-  z-index: -1;
-  pointer-events: none;
+body.theme-info {
+  background-image: url("info-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 body.theme-info .h1 { color: #1e2d3d; border-bottom-color: #9cb5cc; background-image: linear-gradient(to bottom, #ffffff 0%, #dce8f2 45%, #9cb5cc 50%, #68829c 100%); }
