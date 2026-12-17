@@ -39,8 +39,9 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
 }
+
 
 /* Title of website */
 .title {
@@ -163,7 +164,7 @@ body {
   border-top: 2px solid #5da7e5;
   width: 100%;
   box-sizing: border-box;
-  margin-top: 50px;
+  margin-top: auto;
   background-image: linear-gradient(to bottom, #ffffff 0%, #89c4f4 20%, #1d7ecb 70%, #014184 100%);
   padding: 35px 0;
   -webkit-text-stroke: 0px;
@@ -353,10 +354,7 @@ body.theme-eco .main-content h2, body.theme-eco .filter-sidebar h3 { color: #1b6
 body.theme-eco .frutiger-btn { background: linear-gradient(to bottom, #9ef0ad 0%, #38a852 48%, #26873c 52%, #155724 100%); border-color: #155724; color: #ffffff; }
 
 /* glass information */
-body.theme-info {
-  background-image: none !important;
-  background-color: #000000 !important;
-}
+
 body.theme-info {
   background-image: url("frutgierego3.jpeg");
   background-size: cover;
