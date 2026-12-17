@@ -71,38 +71,39 @@
   </div>
 
   <script>
-    let basket = JSON.parse(localStorage.getItem('ktools_basket') || '[]');
-    function renderEco() {
-      const box = document.getElementById('basketItems');
-      const total = basket.reduce((s, x) => s + x.cost * x.qty, 0);
-      document.getElementById('ecoTotal').innerText = total.toFixed(2);
-      if (!basket.length) {
-        box.innerHTML = '<p>Your basket is empty. Visit <a href="Our Tools.html">Our Products</a> to add gear!</p>';
-        return;
-      }
-      box.innerHTML = basket.map((b, i) => `
-        <div class="glossy-card" style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding:14px;box-sizing:border-box;">
-          <div style="text-align:left;"><strong>${b.name}</strong><br><small>Qty: ${b.qty} &times; £${b.cost.toFixed(2)}</small></div>
-          <div><strong>£${(b.cost * b.qty).toFixed(2)}</strong> <button type="button" class="frutiger-btn" onclick="rem(${i})" style="width:auto;margin-left:10px;padding:5px 12px;">Remove</button></div>
-        </div>
-      `).join('');
+  let basket = JSON.parse(localStorage.getItem('ktools_basket') || '[]');
+  function renderEco() {
+    const box = document.getElementById('basketItems');
+    const total = basket.reduce((s, x) => s + x.cost * x.qty, 0);
+    document.getElementById('ecoTotal').innerText = total.toFixed(2);
+    if (!basket.length) {
+      box.innerHTML = '<p>Your basket is empty. Visit <a href="Our Tools.html">Our Products</a> to add gear!</p>';
+      return;
     }
-    function rem(i) {
-      basket.splice(i, 1);
-      localStorage.setItem('ktools_basket', JSON.stringify(basket));
-      renderEco();
-    }
-    function completeEcoOrder(e) {
-      e.preventDefault();
-      if (!basket.length) return alert('Your basket is empty!');
-      alert('Order ORD' + Math.floor(100 + Math.random() * 900) + ' confirmed for ' + document.getElementById('bName').value + '!');
-      basket = [];
-      localStorage.setItem('ktools_basket', '[]');
-      e.target.reset();
-      renderEco();
-    }
+    box.innerHTML = basket.map((b, i) => `
+      <div class="glossy-card" style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding:14px;box-sizing:border-box;">
+        <div style="text-align:left;"><strong>${b.name}</strong><br><small>Qty: ${b.qty} &times; £${b.cost.toFixed(2)}</small></div>
+        <div><strong>£${(b.cost * b.qty).toFixed(2)}</strong> <button type="button" class="frutiger-btn" onclick="rem(${i})" style="width:auto;margin-left:10px;padding:5px 12px;">Remove</button></div>
+      </div>
+    `).join('');
+  }
+  function rem(i) {
+    basket.splice(i, 1);
+    localStorage.setItem('ktools_basket', JSON.stringify(basket));
     renderEco();
-  </script>
+  }
+  function completeEcoOrder(e) {
+    e.preventDefault();
+    if (!basket.length) return alert('Your basket is empty!');
+    alert('Order ORD' + Math.floor(100 + Math.random() * 900) + ' confirmed for ' + document.getElementById('bName').value + '!');
+    basket = [];
+    localStorage.setItem('ktools_basket', '[]');
+    e.target.reset();
+    renderEco();
+  }
+  renderEco();
+</script>
+
 
 </body>
 </html>
